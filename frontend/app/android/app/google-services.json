@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "459176365732",
+    "project_id": "yuva-ai",
+    "storage_bucket": "yuva-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459176365732:android:a393909305339ae511a031",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjAJvuQGn3m7yDaIspMYu7v3bJ_78cb7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
